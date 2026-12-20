@@ -52,7 +52,7 @@
 | 46–52 | NZの小物（お金・地図・写真） | （マスコット）You can learn about life in New Zealand, too! | レッスンでは、NZの暮らしや文化にもふれられるよ。 | 小物の手元写真 |
 | 52–60 | 締め | （マスコット）Next, let's see how lessons work! | 次は、レッスンのようすを見てみよう！／詳しくはホームページで | p.43（歩く） |
 
-> 確認したいこと：先生の呼び方（ノブ先生／Nobu）、「キア・オラ」を入れてよいか、日本語パートの言い回し。
+> 確認したいこと：先生の呼び方（ノブ先生／Nobu）、日本語パートの言い回し。
 
 ---
 
@@ -68,8 +68,6 @@
 | 38–48 | 星を持ってうれしそう | Two people together? A pair lesson is OK, too. | 親子やお友だちと2人で受けることもできるよ。 | p.61（星） |
 | 48–60 | 締め | Try a free trial lesson! | まずは無料体験から。／詳しくはホームページで | p.33（Let's go） |
 
-> 確認したいこと：ペアレッスンは FAQ に「可能」とあるので入れました。推しすぎない方がよければ削ります。
-
 ---
 
 ## #4 特徴② 小学生から大人まで、目的に合わせて（約60秒）
@@ -77,14 +75,13 @@
 | 秒 | 画面 | 声（英語・マスコット） | 字幕（日本語） | 素材 |
 |---|---|---|---|---|
 | 0–3 | 大きな文字 | From kids to grown-ups! | 7歳も、60代も。 | p.52（ジャンプ） |
-| 3–12 | 本を読むキウイ＋「ABC」 | For kids: phonics — sounds and letters. Then Oxford Discover, to think and speak in English. | 小学生は、音と文字をつなぐフォニックス。英語で考えて話す Oxford Discover。 | p.59（本） |
-| 12–20 | 本の山を運ぶ | Exams coming up? We can help with Eiken, too. | 英検対策もできるよ。 | p.63（本の山） |
-| 20–30 | スーツケースのキウイ | Going on a trip? Learn English for airports, hotels and restaurants. | 旅行の前に、空港・ホテル・レストランの英語。 | p.21（I'm going） |
-| 30–38 | 机で勉強 | For work: TOEIC and real conversation. | 仕事には、TOEIC対策と実践英会話。 | p.60（机） |
-| 38–48 | 電球 | Or tell us your goal, and we'll make a plan just for you. | 目標を教えてくれたら、あなただけのメニューをつくるよ。 | p.42（電球） |
+| 3–10 | 本を読むキウイ＋「ABC」 | For kids: phonics — sounds and letters. Then Oxford Discover, to think and speak in English. | 小学生は、音と文字をつなぐフォニックス。英語で考えて話す Oxford Discover。 | p.59（本） |
+| 10–17 | 地球に乗ったキウイ | Already speak English? Keep learning — in English! | 英語が話せる子は、英語のまま、もっと学べる。 | p.46（地球） |
+| 17–23 | 本の山を運ぶ | Exams coming up? We can help with Eiken, too. | 英検対策もできるよ。 | p.63（本の山） |
+| 23–30 | スーツケースのキウイ | Going on a trip? Learn English for airports, hotels and restaurants. | 旅行の前に、空港・ホテル・レストランの英語。 | p.21（I'm going） |
+| 30–37 | 机で勉強 | For work: TOEIC and real conversation. | 仕事には、TOEIC対策と実践英会話。 | p.60（机） |
+| 37–48 | 電球 | Or tell us your goal, and we'll make a plan just for you. | 目標を教えてくれたら、あなただけのメニューをつくるよ。 | p.42（電球） |
 | 48–60 | 締め | Six courses — find yours! | えらべる6つのコース。／詳しくはホームページで | p.30（Wonderful） |
-
-> 確認したいこと：「英語で学ぶ（英語が話せる小学生向け）」をここに1行入れるか。Notion では「並べて打ち出したい方向性のひとつ」になっています。
 
 ---
 
