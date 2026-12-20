@@ -1,0 +1,212 @@
+[
+  {
+    "id": "1-01",
+    "read": "Hello!",
+    "text": "Hello!",
+    "ja": "ハロー！"
+  },
+  {
+    "id": "1-02",
+    "read": "I'm {NAME}, a kiwi bird from New Zealand.",
+    "text": "I'm 【名前】, a kiwi bird from New Zealand.",
+    "ja": "ぼく、【名前】。ニュージーランドの鳥、キウイだよ。"
+  },
+  {
+    "id": "1-03",
+    "read": "Kiwis can't fly... but I came all the way to Japan!",
+    "text": "Kiwis can't fly... but I came all the way to Japan!",
+    "ja": "キウイは飛べないけど…日本まで来ちゃった！"
+  },
+  {
+    "id": "1-04",
+    "read": "I live at Hello Kiwi, an English school in Yao, Osaka.",
+    "text": "I live at Hello Kiwi, an English school in Yao, Osaka.",
+    "ja": "大阪・八尾の英会話教室「ハローキウイ」にいるよ。"
+  },
+  {
+    "id": "1-05",
+    "read": "In these videos, I'll show you what makes Hello Kiwi special.",
+    "text": "In these videos, I'll show you what makes Hello Kiwi special.",
+    "ja": "これから、ハローキウイのいいところを紹介するね。"
+  },
+  {
+    "id": "1-06",
+    "read": "Our teacher from New Zealand. One-on-one lessons. Courses for kids and adults. And you can join from home, too!",
+    "text": "Our teacher from New Zealand. One-on-one lessons. Courses for kids and adults. And you can join from home, too!",
+    "ja": "NZ育ちの先生／1対1のレッスン／子どもも大人も／おうちからも受けられる"
+  },
+  {
+    "id": "1-07",
+    "read": "First, let me introduce our teacher!",
+    "text": "First, let me introduce our teacher!",
+    "ja": "まずは、先生を紹介するね！"
+  },
+  {
+    "id": "1-08",
+    "read": "See you in the next video! Bye!",
+    "text": "See you in the next video! Bye!",
+    "ja": "次の動画で会おうね！／詳しくはホームページで"
+  },
+  {
+    "id": "2-01",
+    "read": "He moved to New Zealand at six, with zero English.",
+    "text": "He moved to New Zealand at six — with zero English.",
+    "ja": "6歳、英語ゼロでニュージーランドへ。"
+  },
+  {
+    "id": "2-07",
+    "read": "You can learn about life in New Zealand, too!",
+    "text": "You can learn about life in New Zealand, too!",
+    "ja": "レッスンでは、NZの暮らしや文化にもふれられるよ。"
+  },
+  {
+    "id": "2-08",
+    "read": "Next, let's see how lessons work!",
+    "text": "Next, let's see how lessons work!",
+    "ja": "次は、レッスンのようすを見てみよう！／詳しくはホームページで"
+  },
+  {
+    "id": "3-01",
+    "read": "Your English doesn't have to be perfect.",
+    "text": "Your English doesn't have to be perfect.",
+    "ja": "英語、完璧じゃなくていい。"
+  },
+  {
+    "id": "3-02",
+    "read": "At Hello Kiwi, every lesson is one-on-one. Just you and the teacher.",
+    "text": "At Hello Kiwi, every lesson is one-on-one. Just you and the teacher.",
+    "ja": "ハローキウイは、ぜんぶ1対1。先生とあなただけ。"
+  },
+  {
+    "id": "3-03",
+    "read": "Fifty minutes, at your own pace.",
+    "text": "50 minutes, at your own pace.",
+    "ja": "1回50分、あなたのペースで。"
+  },
+  {
+    "id": "3-04",
+    "read": "Stuck on a word? That's OK. Just a few words is a great start.",
+    "text": "Stuck on a word? That's OK. Just a few words is a great start.",
+    "ja": "言葉につまっても大丈夫。単語を並べるだけでも、立派な一歩。"
+  },
+  {
+    "id": "3-05",
+    "read": "Never studied English? No problem. Haven't spoken it in years? No problem.",
+    "text": "Never studied English? No problem. Haven't spoken it in years? No problem.",
+    "ja": "英語がはじめてでも、久しぶりでも大丈夫。"
+  },
+  {
+    "id": "3-06",
+    "read": "Two people together? A pair lesson is OK, too.",
+    "text": "Two people together? A pair lesson is OK, too.",
+    "ja": "親子やお友だちと2人で受けることもできるよ。"
+  },
+  {
+    "id": "3-07",
+    "read": "Try a free trial lesson!",
+    "text": "Try a free trial lesson!",
+    "ja": "まずは無料体験から。／詳しくはホームページで"
+  },
+  {
+    "id": "4-01",
+    "read": "From kids to grown-ups!",
+    "text": "From kids to grown-ups!",
+    "ja": "7歳も、60代も。"
+  },
+  {
+    "id": "4-02",
+    "read": "For kids: phonics, sounds and letters. Then Oxford Discover, to think and speak in English.",
+    "text": "For kids: phonics — sounds and letters. Then Oxford Discover, to think and speak in English.",
+    "ja": "小学生は、音と文字をつなぐフォニックス。英語で考えて話す Oxford Discover。"
+  },
+  {
+    "id": "4-03",
+    "read": "Already speak English? Keep learning, in English!",
+    "text": "Already speak English? Keep learning — in English!",
+    "ja": "英語が話せる子は、英語のまま、もっと学べる。"
+  },
+  {
+    "id": "4-04",
+    "read": "Exams coming up? We can help with Eiken, too.",
+    "text": "Exams coming up? We can help with Eiken, too.",
+    "ja": "英検対策もできるよ。"
+  },
+  {
+    "id": "4-05",
+    "read": "Going on a trip? Learn English for airports, hotels and restaurants.",
+    "text": "Going on a trip? Learn English for airports, hotels and restaurants.",
+    "ja": "旅行の前に、空港・ホテル・レストランの英語。"
+  },
+  {
+    "id": "4-06",
+    "read": "For work: toe-ick and real conversation.",
+    "text": "For work: TOEIC and real conversation.",
+    "ja": "仕事には、TOEIC対策と実践英会話。"
+  },
+  {
+    "id": "4-07",
+    "read": "Or tell us your goal, and we'll make a plan just for you.",
+    "text": "Or tell us your goal, and we'll make a plan just for you.",
+    "ja": "目標を教えてくれたら、あなただけのメニューをつくるよ。"
+  },
+  {
+    "id": "4-08",
+    "read": "Six courses. Find yours!",
+    "text": "Six courses — find yours!",
+    "ja": "えらべる6つのコース。／詳しくはホームページで"
+  },
+  {
+    "id": "5-01",
+    "read": "Just an eight-minute walk from Kintetsu Yao Station!",
+    "text": "Just an 8-minute walk from Kintetsu Yao Station!",
+    "ja": "近鉄八尾から歩いて8分。"
+  },
+  {
+    "id": "5-02",
+    "read": "Our classroom is on the fourth floor, inside Keep On Labo.",
+    "text": "Our classroom is on the 4th floor, inside Keepon Labo.",
+    "ja": "教室は、キープオンラボの4階。"
+  },
+  {
+    "id": "5-03",
+    "read": "It's a private booth, so you can talk freely.",
+    "text": "It's a private booth, so you can talk freely.",
+    "ja": "ドアで仕切られた個室だから、気軽に話せるよ。"
+  },
+  {
+    "id": "5-04",
+    "read": "Can't come today? Join online from home.",
+    "text": "Can't come today? Join online from home.",
+    "ja": "来られない日は、おうちからオンラインで。"
+  },
+  {
+    "id": "5-05",
+    "read": "Just click the link. No app needed.",
+    "text": "Just click the link — no app needed.",
+    "ja": "URLを押すだけ。アプリは不要。"
+  },
+  {
+    "id": "5-06",
+    "read": "Free trial: thirty minutes, online or in class.",
+    "text": "Free trial: 30 minutes, online or in class.",
+    "ja": "無料体験は30分。教室でもオンラインでも。"
+  },
+  {
+    "id": "5-07",
+    "read": "See you at Hello Kiwi!",
+    "text": "See you at Hello Kiwi!",
+    "ja": "ハローキウイで待ってるね！／詳しくはホームページで"
+  },
+  {
+    "id": "J-34",
+    "read": "What kind of courses are there?",
+    "text": "What kind of courses are there?",
+    "ja": "どんなコースがあるのかな？"
+  },
+  {
+    "id": "J-45",
+    "read": "So, where is Hello Kiwi?",
+    "text": "So, where is Hello Kiwi?",
+    "ja": "ハローキウイって、どこにあるの？"
+  }
+]
