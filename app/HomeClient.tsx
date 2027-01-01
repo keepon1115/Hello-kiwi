@@ -12,49 +12,52 @@ export function HomeClient({ posts }: { posts: NotePost[] }) {
   return (
     <>
       <section className="hero">
-        <div className="container hero-inner">
-          <Reveal className="hero-art">
-            <ImageSlot
-              src="/assets/images/hero/hero-main.png"
-              label="hero-main"
-              alt="Hello Kiwi英会話のメインビジュアル"
-              ratio="16/9"
-              priority
-              className="hero-img hero-img-desktop"
-            />
-            <ImageSlot
-              src="/assets/images/hero/hero-main2.png"
-              label="hero-main2"
-              alt="Hello Kiwi英会話のメインビジュアル"
-              priority
-              className="hero-img hero-img-mobile"
-            />
-          </Reveal>
-          <Link href="/trial" className="campaign-banner">
-            <img
-              src="/assets/images/hero/2027.1a.png"
-              alt="新春キャンペーン。2027年、英語を始めるなら今。入会金0円、体験レッスン30分が50分に。1月限定・全12枠。"
-            />
-          </Link>
-          <p className="hero-lead">
-            小学生から大人まで対応。
-            <br />
-            ニュージーランド育ちの講師と、1対1のプライベートレッスン。
-            <br />
-            英語がはじめてでも大丈夫。
-            <br />
-            あなたのペースで「伝わる楽しさ」を見つけていきましょう。
-          </p>
-          <div className="hero-cta">
-            <Link href="/trial" className="btn btn-primary btn-lg">
-              無料体験に申し込む
-            </Link>
-            <Link href="/courses" className="btn btn-ghost">
-              コースを見る →
-            </Link>
-          </div>
-        </div>
-      </section>
+  <div className="container hero-inner">
+    <Reveal className="hero-art">
+      <ImageSlot
+        src="/assets/images/hero/hero-main.png"
+        label="hero-main"
+        alt="Hello Kiwi英会話のメインビジュアル"
+        ratio="16/9"
+        priority
+        className="hero-img hero-img-desktop"
+      />
+      <ImageSlot
+        src="/assets/images/hero/hero-main2.png"
+        label="hero-main2"
+        alt="Hello Kiwi英会話のメインビジュアル"
+        priority
+        className="hero-img hero-img-mobile"
+      />
+    </Reveal>
+
+    <p className="hero-lead">
+      小学生から大人まで対応。
+      <br />
+      ニュージーランド育ちの講師と、1対1のプライベートレッスン。
+      <br />
+      英語がはじめてでも大丈夫。
+      <br />
+      あなたのペースで「伝わる楽しさ」を見つけていきましょう。
+    </p>
+
+    <Link href="/trial" className="campaign-banner">
+      <img
+        src="/assets/images/hero/2027.1a.png"
+        alt="新春キャンペーン。2027年、英語を始めるなら今。入会金0円、体験レッスン30分が50分に。1月限定・全12枠。"
+      />
+    </Link>
+
+    <div className="hero-cta">
+      <Link href="/trial" className="btn btn-primary btn-lg">
+        無料体験に申し込む
+      </Link>
+      <Link href="/courses" className="btn btn-ghost">
+        コースを見る →
+      </Link>
+    </div>
+  </div>
+</section>
 
       <section className="section">
         <div className="container">
