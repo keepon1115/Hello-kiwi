@@ -30,6 +30,12 @@ export function HomeClient({ posts }: { posts: NotePost[] }) {
               className="hero-img hero-img-mobile"
             />
           </Reveal>
+          <Link href="/trial" className="campaign-banner">
+            <img
+              src="/assets/images/hero/2027.1a.png"
+              alt="新春キャンペーン。2027年、英語を始めるなら今。入会金0円、体験レッスン30分が50分に。1月限定・全12枠。"
+            />
+          </Link>
           <p className="hero-lead">
             小学生から大人まで対応。
             <br />
@@ -158,6 +164,26 @@ export function HomeClient({ posts }: { posts: NotePost[] }) {
         :global(.hero-art) :global(.hero-img-mobile) { display: none; }
         .hero-lead { color: var(--cocoa-soft); margin: 0 auto 22px; max-width: 34em; }
         .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+        :global(.campaign-banner) {
+          display: block;
+          width: 100%;
+          max-width: 960px;
+          margin: 4px auto clamp(22px, 4vw, 32px);
+          border-radius: 20px;
+          overflow: hidden;
+          line-height: 0;
+          box-shadow: var(--shadow-soft);
+          transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+        :global(.campaign-banner) img {
+          width: 100%;
+          height: auto;
+          border-radius: inherit;
+        }
+        :global(.campaign-banner:hover) {
+          transform: translateY(-6px);
+          box-shadow: var(--shadow-lift);
+        }
         .field-band { background: color-mix(in srgb, var(--page) 78%, var(--leaf-green) 7%); }
         .teacher-band { background: color-mix(in srgb, var(--page) 70%, var(--kiwi-orange) 6%); }
         :global(.teacher-card) { text-align: center; }
@@ -188,6 +214,9 @@ export function HomeClient({ posts }: { posts: NotePost[] }) {
         :global(.bmini) h3 { font-size: 1rem; margin: 6px 0 0; }
         .blog-empty { color: var(--cocoa-soft); margin: 0; text-align: center; }
         .center-link { text-align: center; margin-top: 28px; }
+        @media (prefers-reduced-motion: reduce) {
+          :global(.campaign-banner:hover) { transform: none; }
+        }
         @container (max-width: 679px) {
           .hero {
             padding-top: 0;

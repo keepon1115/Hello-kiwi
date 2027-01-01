@@ -26,10 +26,39 @@ export function TrialClient() {
             <br />
             オンラインはGoogle Meetを使用します。お送りするURLをクリックするだけで簡単に参加でき、アプリのダウンロードや会員登録は一切不要ですので、初めての方もご安心ください。
           </p>
-          <a href={LINKS.booking} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">
-            無料体験レッスンを予約する
-          </a>
-        </div>
+          <div className="campaign">
+  <h2 style={{
+    fontSize: "clamp(22px, 4vw, 30px)",
+    fontWeight: 700,
+    textAlign: "center",
+    marginBottom: "12px"
+  }}>
+    1月限定！新春キャンペーン
+  </h2>
+
+  <p className="campaign-note" style={{ textAlign: "center" }}>
+    今なら、通常30分の無料体験レッスンを50分に延長！
+  </p>
+
+  <img
+    src="/assets/images/hero/2027.1.png"
+    alt="新春キャンペーンの詳細。入会金0円。体験レッスンが30分から50分に延長。"
+  />
+
+  <p className="campaign-note" style={{
+    textAlign: "center",
+    marginTop: "16px"
+  }}>
+    50分体験をご希望の方は、予約フォームの「英語を学びたい理由」に
+    <strong>「50MINS」</strong>
+    とご記入ください。
+  </p>
+</div>
+
+<a href={LINKS.booking} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">
+  無料体験レッスンを予約する
+</a>
+</div>
       </section>
 
       <section className="section">
@@ -56,6 +85,29 @@ export function TrialClient() {
         }
         .page-hero h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 10px 0 14px; }
         .page-hero .lead { color: var(--cocoa-soft); max-width: 42em; margin: 0 auto 24px; }
+        .campaign {
+          width: 100%;
+          max-width: 600px;
+          margin: 8px auto 28px;
+        }
+        .campaign-note {
+          color: var(--cocoa-soft);
+          font-size: 0.95rem;
+          text-align: left;
+          margin: 0 0 16px;
+        }
+        .campaign img {
+          width: 100%;
+          height: auto;
+          border-radius: 18px;
+          box-shadow: var(--shadow-soft);
+        }
+        .campaign :global(.btn) { margin-top: 18px; }
+        .regular-bridge {
+          color: var(--cocoa-soft);
+          font-size: 0.92rem;
+          margin: 0 auto 12px;
+        }
         :global(.trial-character) { margin: 0 auto; overflow: visible; }
         :global(.trial-character) :global(img) { object-fit: contain; }
         .trial-card-wrap { max-width: 720px; }
